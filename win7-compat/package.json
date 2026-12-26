@@ -1,0 +1,22 @@
+{
+  "name": "@local/dsh-win7-compat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows 7 compatibility shim: selects the built-in fallback subprocess runtime when nested Job Objects are unavailable.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

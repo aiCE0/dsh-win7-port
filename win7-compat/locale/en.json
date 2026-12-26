@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows 7 subprocess compatibility",
+    "description": "Uses DSH's built-in fallback subprocess runtime on Windows 7, where nested Job Objects are unavailable. Restores PowerShell, glob, and grep tools."
+  }
+}

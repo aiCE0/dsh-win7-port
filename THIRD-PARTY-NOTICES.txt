@@ -1,0 +1,43 @@
+DeepSeek Harness для Windows 7 — сведения о сторонних компонентах
+================================================================
+
+Это неофициальная сборка для исследования совместимости. Она не связана с
+Hangzhou DeepSeek Artificial Intelligence Co., Ltd. и не одобрена ею.
+Права на DeepSeek Harness Desktop и поставляемые с ним пакеты и ресурсы
+принадлежат DeepSeek и соответствующим правообладателям. Официальный пакет
+@deepseek-ai/dsh-desktop 0.3.0-rc.5 заявляет лицензию MIT в своём package.json;
+для встроенных сторонних компонентов действуют их собственные лицензии.
+Тексты лицензий из установленной поставки сохранены в app, включая LICENSE,
+LICENSE.electron.txt, LICENSES.chromium.html и лицензии пакетов внутри
+resources\app.asar и resources\app.asar.unpacked.
+
+Electron-ядро: electron-legacy v44.11.5 от Alex313031
+  Источник: https://github.com/Alex313031/electron-legacy/releases/tag/v44.11.5
+  Архив: electron-v44.11.5-win32-x64.zip, 158 698 101 байт
+  SHA-256 архива: c59130291c70dfbd3dedcc2663a64bed82475898be4a6c050a835586a9227ea6
+  Включает Electron 44.11.5, Chromium 152.0.7977.169, Node.js 24.22.3 и
+  слой совместимости winwrap.dll. Производные Electron/Chromium распространяются
+  под MIT/BSD-подобными лицензиями; см. файлы LICENSE в app.
+  В сборке исполняемый файл ядра находится как DeepSeek Harness.exe; рядом
+  сохранён исходный electron.exe из того же архива.
+
+ripgrep 13.0.0 (BurntSushi/ripgrep)
+  Источник: https://github.com/BurntSushi/ripgrep/releases/tag/13.0.0
+  Официальный Windows x64 бинарник ripgrep 13.0.0 заменяет несовместимый с
+  Windows 7 @vscode/ripgrep 1.18.0 в resources\app.asar.unpacked.
+  SHA-256 установленного rg.exe:
+  ab5595a4f7a6b918cece0e7e22ebc883ead6163948571419a1dd5cd3c7f37972
+  ripgrep распространяется под MIT или Unlicense (на выбор).
+
+@local/dsh-win7-compat 1.0.0
+  Небольшой локальный плагин-совместимость, написанный для этого порта.
+  На Windows 7 выбирает встроенный резервный механизм DSH для запуска обычных
+  подпроцессов. Исходник открыт в репозитории: win7-compat\.
+
+Пакеты в app\resources\runtime\primary-runtime\dependencies\python,
+app\resources\app.asar.unpacked\dsh\node_modules\@deepseek-ai\libreoffice-kit-win32-x64
+и другие поставляются в составе исходной установки DeepSeek Harness. Их условия
+и уведомления находятся в соответствующих каталогах и внутри app.asar.
+
+Сборка предоставляется «как есть», без явных или подразумеваемых гарантий.
+Если правообладатель потребует снять неофициальную публикацию, она будет снята.

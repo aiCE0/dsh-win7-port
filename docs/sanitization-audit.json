@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "app_files": 8038,
+  "app_bytes": 1426573095,
+  "full_byte_compare_equal": true,
+  "excluded_runtime_log_absent": true,
+  "seed_profile_files": 15,
+  "plugin_copies_match_source": true,
+  "personal_literal_hits": 0,
+  "problems": []
+}

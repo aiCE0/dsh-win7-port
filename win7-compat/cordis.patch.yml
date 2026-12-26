@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-win7-compat
+      name: '@local/dsh-win7-compat'
+      config: {}

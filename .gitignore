@@ -1,0 +1,15 @@
+# Build output and runtime data never belong in the source repository.
+/build/
+/dist/
+*.zip
+*.zip.sha256
+*.rar
+.credentials.yaml
+.anonymous-user-id
+data/
+test/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
